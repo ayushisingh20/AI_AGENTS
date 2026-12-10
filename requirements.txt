@@ -1,0 +1,13 @@
+# Core
+langgraph
+langchain
+langchain-groq
+langchain-tavily   # optional: web search tool
+
+# Helpers
+requests
+python-dotenv
+
+# To run the notebook
+jupyterlab
+ipykernel
